@@ -1,174 +1,174 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>StoreScope Weekly · 2026-W48</title>
+    <title>StoreScope Weekly · 2026-W49</title>
     <link>https://ddookim.github.io/storescope/digest-sample.html</link>
     <atom:link href="https://ddookim.github.io/storescope/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Newest DTC brand product launches from 50+ curated Shopify brands. Updated every Monday. Hot: Dresses (76), Matching Sets (68), Mens Screen Tops (54), Luxe (50), Lingerie & Sleepwear (47).</description>
+    <description>Newest DTC brand product launches from 50+ curated Shopify brands. Updated every Monday. Hot: Semi Permanent Tattoo (335), Dresses (68), Bundle (63), Tea & Coffee (58), Matching Sets (49).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 23 Nov 2026 03:39:58 +0000</lastBuildDate>
-    <pubDate>Mon, 23 Nov 2026 03:39:58 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:09:37 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 04:09:37 +0000</pubDate>
     <ttl>10080</ttl>
     <generator>StoreScope pipeline/latest_products.py</generator>
     <item>
-      <title>Mickey Mouse Embroidered Baby Tee - Black</title>
+      <title>Claw Clip</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p1</link>
-      <guid isPermaLink="false">fashionnova.com#mickey-mouse-embroidered-baby-tee-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 09:50:20 -0800</pubDate>
-      <description>Fashion Nova · Screens Tops and Bottoms · $9.99 · 0.4d old</description>
-      <category>Screens Tops and Bottoms</category>
+      <guid isPermaLink="false">glossier.com#claw-clip</guid>
+      <pubDate>Sun, 29 Nov 2026 20:33:02 -0500</pubDate>
+      <description>Glossier · Merch · $5.00 · 0.1d old</description>
+      <category>Merch</category>
     </item>
     <item>
-      <title>The Deck Pant in Dark Navy Bedford Cord</title>
+      <title>24/7® Classic Smoothing Scoop Wireless Bra</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p2</link>
-      <guid isPermaLink="false">taylorstitch.com#deck-pant-in-dark-navy-bedford-cord-2512</guid>
-      <pubDate>Fri, 20 Nov 2026 11:02:26 -0800</pubDate>
-      <description>Taylor Stitch · Bottoms · $148.00 · 2.4d old</description>
-      <category>Bottoms</category>
-    </item>
-    <item>
-      <title>Mountain Summit Apex Hat</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p3</link>
-      <guid isPermaLink="false">tentree.com#mountain-summit-apex-hat-ridgeline-meteorite-black</guid>
-      <pubDate>Thu, 19 Nov 2026 17:25:26 -0700</pubDate>
-      <description>tentree · Accessories · $36.00 · 3.1d old</description>
-      <category>Accessories</category>
-    </item>
-    <item>
-      <title>TempSync™ Lounge Cooling Sleep Pant</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p4</link>
-      <guid isPermaLink="false">thirdlove.com#tempsync-lounge-cooling-sleep-pant-pinot</guid>
-      <pubDate>Thu, 19 Nov 2026 12:48:41 -0800</pubDate>
-      <description>Thirdlove · Sleepwear · $98.00 · 3.3d old</description>
+      <guid isPermaLink="false">thirdlove.com#24-7-classic-smoothing-scoop-wireless-bra-starlight</guid>
+      <pubDate>Sun, 29 Nov 2026 11:56:54 -0800</pubDate>
+      <description>Thirdlove · Sleepwear · $15.00 · 0.3d old</description>
       <category>Sleepwear</category>
     </item>
     <item>
-      <title>Too Rare Rhinestone Embellished Mini Dress - Black</title>
+      <title>Women&#x27;s Seventyseven Cord Shorts - FINAL SALE</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p3</link>
+      <guid isPermaLink="false">outerknown.com#womens-seventyseven-cord-washed-marine</guid>
+      <pubDate>Sat, 28 Nov 2026 10:37:43 -0800</pubDate>
+      <description>OK Womens · Non Denim Bottoms · $52.80 · 1.4d old</description>
+      <category>Non Denim Bottoms</category>
+    </item>
+    <item>
+      <title>All Time Scallop Trunks - FINAL SALE</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p4</link>
+      <guid isPermaLink="false">outerknown.com#all-time-scallop-big-dipper</guid>
+      <pubDate>Sat, 28 Nov 2026 10:37:42 -0800</pubDate>
+      <description>OK Mens · Swim Bottoms · $58.80 · 1.4d old</description>
+      <category>Swim Bottoms</category>
+    </item>
+    <item>
+      <title>Luna Wrap Dress - FINAL SALE</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p5</link>
-      <guid isPermaLink="false">fashionnova.com#too-rare-rhinestone-embellished-mini-dress-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 09:35:20 -0800</pubDate>
-      <description>Fashion Nova · Dresses · $21.99 · 0.4d old</description>
+      <guid isPermaLink="false">outerknown.com#luna-wrap-dress-salt</guid>
+      <pubDate>Sat, 28 Nov 2026 10:37:36 -0800</pubDate>
+      <description>Ok Womens · Woven Dresses · $74.00 · 1.4d old</description>
+      <category>Woven Dresses</category>
+    </item>
+    <item>
+      <title>The S/S Studio Shirt - FINAL SALE</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p6</link>
+      <guid isPermaLink="false">outerknown.com#the-s-s-studio-shirt-marine-ikat-check</guid>
+      <pubDate>Sat, 28 Nov 2026 10:35:39 -0800</pubDate>
+      <description>Ok Mens · Woven Shirts · $39.00 · 1.4d old</description>
+      <category>Woven Shirts</category>
+    </item>
+    <item>
+      <title>FYOK Captain&#x27;s Hat - FINAL SALE</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p7</link>
+      <guid isPermaLink="false">outerknown.com#fyok-captains-hat-hazy-sea</guid>
+      <pubDate>Sat, 28 Nov 2026 10:22:38 -0800</pubDate>
+      <description>OK Accessories · Accessories · $18.00 · 1.4d old</description>
+      <category>Accessories</category>
+    </item>
+    <item>
+      <title>Vivian Corset Satin Micro Mini Dress - Plum</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p8</link>
+      <guid isPermaLink="false">fashionnova.com#vivian-corset-satin-micro-mini-dress-fncolorname-plum</guid>
+      <pubDate>Fri, 27 Nov 2026 16:04:14 -0800</pubDate>
+      <description>Fashion Nova · Dresses · $31.99 · 2.2d old</description>
       <category>Dresses</category>
     </item>
     <item>
-      <title>Celeste Faux Suede Funnel Neck Wide Leg Pant Set - Camel</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p6</link>
-      <guid isPermaLink="false">fashionnova.com#celeste-faux-suede-funnel-neck-wide-leg-pant-set-fncolorname-camel</guid>
-      <pubDate>Sun, 22 Nov 2026 09:35:20 -0800</pubDate>
-      <description>Fashion Nova · Matching Sets · $39.99 · 0.4d old</description>
-      <category>Matching Sets</category>
-    </item>
-    <item>
-      <title>Second Skin Deep U Neck Cami - Chocolate</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p7</link>
-      <guid isPermaLink="false">fashionnova.com#second-skin-deep-u-neck-cami-fncolorname-chocolate</guid>
-      <pubDate>Sun, 22 Nov 2026 09:05:32 -0800</pubDate>
-      <description>Fashion Nova · Knit Tops · $8.99 · 0.4d old</description>
-      <category>Knit Tops</category>
-    </item>
-    <item>
-      <title>City Girl Boucle Coat - Black</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p8</link>
-      <guid isPermaLink="false">fashionnova.com#city-girl-boucle-coat-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 09:05:31 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $64.99 · 0.4d old</description>
-      <category>Luxe</category>
-    </item>
-    <item>
-      <title>100% Premium Cotton Cinched Long Sleeve Top - White</title>
+      <title>The Jackson Jacket in Rinsed Nep Hemp Selvedge</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p9</link>
-      <guid isPermaLink="false">fashionnova.com#100-premium-cotton-cinched-long-sleeve-top-fncolorname-white</guid>
-      <pubDate>Sun, 22 Nov 2026 08:50:19 -0800</pubDate>
-      <description>Fashion Nova · Knit Tops · $14.99 · 0.5d old</description>
-      <category>Knit Tops</category>
+      <guid isPermaLink="false">taylorstitch.com#jackson-jacket-in-rinsed-nep-hemp-selvedge-2611</guid>
+      <pubDate>Fri, 27 Nov 2026 09:41:08 -0800</pubDate>
+      <description>Taylor Stitch · Outerwear · $348.00 · 2.4d old</description>
+      <category>Outerwear</category>
     </item>
     <item>
-      <title>Pique Stripe Relaxed Polo - Red/combo</title>
+      <title>The Twin Guardians</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p10</link>
-      <guid isPermaLink="false">fashionnova.com#pique-stripe-relaxed-polo-fncolorname-red-combo</guid>
-      <pubDate>Sun, 22 Nov 2026 07:50:21 -0800</pubDate>
-      <description>Fashion Nova · Mens Knit Tops · $16.99 · 0.5d old</description>
-      <category>Mens Knit Tops</category>
+      <guid isPermaLink="false">inkbox.com#the-twin-guardians</guid>
+      <pubDate>Thu, 26 Nov 2026 13:28:57 -0700</pubDate>
+      <description>Ilaydatlas · Semi Permanent Tattoo · $21.00 · 3.3d old</description>
+      <category>Semi Permanent Tattoo</category>
     </item>
     <item>
-      <title>Self Made 0035 Distressed Vintage Boxy Short Sleeve Tee - Dark Grey</title>
+      <title>The Team Crew  - Outerworn</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p11</link>
-      <guid isPermaLink="false">fashionnova.com#self-made-0035-distressed-vintage-boxy-short-sleeve-tee-fncolorname-dark-grey</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:24 -0800</pubDate>
-      <description>Fashion Nova · Mens Screen Tops · $10.99 · 0.5d old</description>
-      <category>Mens Screen Tops</category>
+      <guid isPermaLink="false">outerknown.com#the-team-crew-vnodoug2gc-resale</guid>
+      <pubDate>Thu, 26 Nov 2026 11:48:11 -0800</pubDate>
+      <description>Trove · Loungewear Tops · $75.00 · 3.3d old</description>
+      <category>Loungewear Tops</category>
     </item>
     <item>
-      <title>Iris 2 Piece Shirt Set - Black</title>
+      <title>Trippy Coffee</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p12</link>
-      <guid isPermaLink="false">fashionnova.com#iris-2-piece-shirt-set-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:24 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $54.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">inkbox.com#trippy-coffee</guid>
+      <pubDate>Thu, 26 Nov 2026 10:22:40 -0700</pubDate>
+      <description>Elodots · Semi Permanent Tattoo · $12.00 · 3.4d old</description>
+      <category>Semi Permanent Tattoo</category>
     </item>
     <item>
-      <title>Maison Aurele Vintage Boxy Short Sleeve Tee - Brown</title>
+      <title>Sunflower Sea Turtle</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p13</link>
-      <guid isPermaLink="false">fashionnova.com#maison-aurele-vintage-boxy-short-sleeve-tee-fncolorname-brown</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:23 -0800</pubDate>
-      <description>Fashion Nova · Mens Screen Tops · $9.99 · 0.5d old</description>
-      <category>Mens Screen Tops</category>
+      <guid isPermaLink="false">inkbox.com#sunflower-sea-turtle</guid>
+      <pubDate>Thu, 26 Nov 2026 09:47:47 -0700</pubDate>
+      <description>Louiseflowerbloom · Semi Permanent Tattoo · $22.00 · 3.5d old</description>
+      <category>Semi Permanent Tattoo</category>
     </item>
     <item>
-      <title>Design Dept NYC Studio Vintage Boxy Short Sleeve Tee - Black</title>
+      <title>Roller Lite | Wheel Replacement - set of 2</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p14</link>
-      <guid isPermaLink="false">fashionnova.com#design-dept-nyc-studio-vintage-boxy-short-sleeve-tee-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:23 -0800</pubDate>
-      <description>Fashion Nova · Mens Screen Tops · $9.99 · 0.5d old</description>
-      <category>Mens Screen Tops</category>
+      <guid isPermaLink="false">peakdesign.com#roller-lite-wheel-replacement-set-of-2</guid>
+      <pubDate>Wed, 25 Nov 2026 11:50:39 -0800</pubDate>
+      <description>Peak Design Replacement Parts · Bags · $14.95 · 4.3d old</description>
+      <category>Bags</category>
     </item>
     <item>
-      <title>Stevie Belted Faux Leather Jacket - Cognac</title>
+      <title>Sad Cowboy Club</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p15</link>
-      <guid isPermaLink="false">fashionnova.com#stevie-belted-faux-leather-jacket-fncolorname-cognac</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:23 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $59.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">inkbox.com#sad-cowboy-club</guid>
+      <pubDate>Wed, 25 Nov 2026 11:08:33 -0700</pubDate>
+      <description>Sad People Club · Semi Permanent Tattoo · $18.00 · 4.4d old</description>
+      <category>Semi Permanent Tattoo</category>
     </item>
     <item>
-      <title>Tatum Faux Fur Puffer Jacket - Black</title>
+      <title>The Mug Club Duo Mugs</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p16</link>
-      <guid isPermaLink="false">fashionnova.com#tatum-faux-fur-puffer-jacket-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 07:36:23 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $149.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">maxwellandwilliams.com#mwv192</guid>
+      <pubDate>Wed, 25 Nov 2026 18:09:02 +1100</pubDate>
+      <description>Maxwell &amp; Williams · Tea &amp; Coffee · $5.97 · 4.9d old</description>
+      <category>Tea &amp; Coffee</category>
     </item>
     <item>
-      <title>Fallon Faux Fur Jacket - White/combo</title>
+      <title>Botanika Christmas Diffusers</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p17</link>
-      <guid isPermaLink="false">fashionnova.com#fallon-faux-fur-jacket-fncolorname-white-combo</guid>
-      <pubDate>Sun, 22 Nov 2026 07:35:24 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $99.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">maxwellandwilliams.com#mwv380</guid>
+      <pubDate>Wed, 25 Nov 2026 17:56:49 +1100</pubDate>
+      <description>Love Anna x · Fragrance · $29.97 · 4.9d old</description>
+      <category>Fragrance</category>
     </item>
     <item>
-      <title>Feeling Luxe Cape Jumpsuit - Black</title>
+      <title>Women&#x27;s Swift Satin Reversible Skirt - Black</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p18</link>
-      <guid isPermaLink="false">fashionnova.com#feeling-luxe-cape-jumpsuit-fncolorname-black</guid>
-      <pubDate>Sun, 22 Nov 2026 07:35:24 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $69.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">ministryofsupply.com#womens-swift-satin-reversible-skirt-black</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:48 -0500</pubDate>
+      <description>Women&#x27;s Swift Satin Reversible Skirt Sal · Women&#x27;s Sale · $82.00 · 5.2d old</description>
+      <category>Women&#x27;s Sale</category>
     </item>
     <item>
-      <title>Faye Embellished Tweed Midi Skirt Set - Navy</title>
+      <title>Blueberry Vanilla - 20 Oatmeal Packets (4 Boxes)</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p19</link>
-      <guid isPermaLink="false">fashionnova.com#faye-embellished-tweed-midi-skirt-set-fncolorname-navy</guid>
-      <pubDate>Sun, 22 Nov 2026 07:35:23 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $84.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">magicspoon.com#blueberry-vanilla-oatmeal-4boxes</guid>
+      <pubDate>Tue, 24 Nov 2026 15:43:05 -0500</pubDate>
+      <description>Magic Spoon · Oatmeal · $31.96 · 5.3d old</description>
+      <category>Oatmeal</category>
     </item>
     <item>
-      <title>Forever A Classic Strapless Gown - Mauve</title>
+      <title>Women&#x27;s Velocity Relaxed Pant - Dark Charcoal Heather (MPS)</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p20</link>
-      <guid isPermaLink="false">fashionnova.com#forever-a-classic-strapless-gown-fncolorname-mauve</guid>
-      <pubDate>Sun, 22 Nov 2026 07:35:23 -0800</pubDate>
-      <description>Fashion Nova · Luxe · $89.99 · 0.5d old</description>
-      <category>Luxe</category>
+      <guid isPermaLink="false">ministryofsupply.com#womens-velocity-relaxed-pant-dark-charcoal-heather-mps</guid>
+      <pubDate>Tue, 24 Nov 2026 15:36:25 -0500</pubDate>
+      <description>Women&#x27;s Velocity Pant (MPS) · Women&#x27;s Bottoms · $149.00 · 5.3d old</description>
+      <category>Women&#x27;s Bottoms</category>
     </item>
   </channel>
 </rss>
