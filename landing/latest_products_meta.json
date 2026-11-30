@@ -1,74 +1,78 @@
 {
-  "generated_at": "2026-11-23T03:39:58.142104+00:00",
-  "week": "2026-W48",
+  "generated_at": "2026-11-30T04:09:37.776804+00:00",
+  "week": "2026-W49",
   "total_products_before_dedupe": null,
-  "total_after_dedupe": 776,
+  "total_after_dedupe": 1548,
   "top_products_returned": 20,
   "categories": [
     {
+      "product_type": "Semi Permanent Tattoo",
+      "product_count": 335,
+      "vendor_count": 37,
+      "top_vendors": [
+        "Aimee Isabel",
+        "Alexandra Newbould",
+        "Angelo R"
+      ]
+    },
+    {
       "product_type": "Dresses",
-      "product_count": 76,
+      "product_count": 68,
+      "vendor_count": 3,
+      "top_vendors": [
+        "Fashion Nova",
+        "OK Womens",
+        "Trove"
+      ]
+    },
+    {
+      "product_type": "Bundle",
+      "product_count": 63,
+      "vendor_count": 2,
+      "top_vendors": [
+        "Peak Design",
+        "kylie-cosmetics"
+      ]
+    },
+    {
+      "product_type": "Tea & Coffee",
+      "product_count": 58,
       "vendor_count": 1,
       "top_vendors": [
-        "Fashion Nova"
+        "Maxwell & Williams"
       ]
     },
     {
       "product_type": "Matching Sets",
-      "product_count": 68,
+      "product_count": 49,
       "vendor_count": 1,
       "top_vendors": [
         "Fashion Nova"
       ]
     },
     {
-      "product_type": "Mens Screen Tops",
-      "product_count": 54,
+      "product_type": "Servingware",
+      "product_count": 38,
+      "vendor_count": 1,
+      "top_vendors": [
+        "Maxwell & Williams"
+      ]
+    },
+    {
+      "product_type": "Jeans",
+      "product_count": 34,
       "vendor_count": 1,
       "top_vendors": [
         "Fashion Nova"
       ]
     },
     {
-      "product_type": "Luxe",
-      "product_count": 50,
-      "vendor_count": 1,
+      "product_type": "Christmas",
+      "product_count": 32,
+      "vendor_count": 2,
       "top_vendors": [
-        "Fashion Nova"
-      ]
-    },
-    {
-      "product_type": "Lingerie & Sleepwear",
-      "product_count": 47,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Fashion Nova"
-      ]
-    },
-    {
-      "product_type": "Screens Tops and Bottoms",
-      "product_count": 45,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Fashion Nova"
-      ]
-    },
-    {
-      "product_type": "Accessories",
-      "product_count": 41,
-      "vendor_count": 3,
-      "top_vendors": [
-        "Fashion Nova",
-        "Taylor Stitch",
-        "tentree"
-      ]
-    },
-    {
-      "product_type": "Knit Tops",
-      "product_count": 29,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Fashion Nova"
+        "Love Anna x",
+        "Maxwell & Williams"
       ]
     }
   ]
