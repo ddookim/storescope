@@ -1,57 +1,28 @@
 {
-  "generated_at": "2026-11-30T04:09:37.776804+00:00",
-  "week": "2026-W49",
+  "generated_at": "2026-12-07T04:13:39.777728+00:00",
+  "week": "2026-W50",
   "total_products_before_dedupe": null,
-  "total_after_dedupe": 1548,
+  "total_after_dedupe": 811,
   "top_products_returned": 20,
   "categories": [
     {
-      "product_type": "Semi Permanent Tattoo",
-      "product_count": 335,
-      "vendor_count": 37,
-      "top_vendors": [
-        "Aimee Isabel",
-        "Alexandra Newbould",
-        "Angelo R"
-      ]
-    },
-    {
-      "product_type": "Dresses",
-      "product_count": 68,
-      "vendor_count": 3,
-      "top_vendors": [
-        "Fashion Nova",
-        "OK Womens",
-        "Trove"
-      ]
-    },
-    {
-      "product_type": "Bundle",
-      "product_count": 63,
-      "vendor_count": 2,
-      "top_vendors": [
-        "Peak Design",
-        "kylie-cosmetics"
-      ]
-    },
-    {
       "product_type": "Tea & Coffee",
-      "product_count": 58,
+      "product_count": 59,
       "vendor_count": 1,
       "top_vendors": [
         "Maxwell & Williams"
       ]
     },
     {
-      "product_type": "Matching Sets",
-      "product_count": 49,
+      "product_type": "Servingware",
+      "product_count": 39,
       "vendor_count": 1,
       "top_vendors": [
-        "Fashion Nova"
+        "Maxwell & Williams"
       ]
     },
     {
-      "product_type": "Servingware",
+      "product_type": "Dinnerware",
       "product_count": 38,
       "vendor_count": 1,
       "top_vendors": [
@@ -59,20 +30,46 @@
       ]
     },
     {
-      "product_type": "Jeans",
-      "product_count": 34,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Fashion Nova"
-      ]
-    },
-    {
-      "product_type": "Christmas",
-      "product_count": 32,
+      "product_type": "Fragrance",
+      "product_count": 27,
       "vendor_count": 2,
       "top_vendors": [
         "Love Anna x",
         "Maxwell & Williams"
+      ]
+    },
+    {
+      "product_type": "Wide Leg",
+      "product_count": 26,
+      "vendor_count": 1,
+      "top_vendors": [
+        "Gymshark"
+      ]
+    },
+    {
+      "product_type": "Full Length",
+      "product_count": 23,
+      "vendor_count": 1,
+      "top_vendors": [
+        "Gymshark"
+      ]
+    },
+    {
+      "product_type": "Napery",
+      "product_count": 22,
+      "vendor_count": 1,
+      "top_vendors": [
+        "Maxwell & Williams"
+      ]
+    },
+    {
+      "product_type": "Woven Shirts",
+      "product_count": 21,
+      "vendor_count": 4,
+      "top_vendors": [
+        "OK Mens",
+        "OK Womens",
+        "Ok Mens"
       ]
     }
   ]
