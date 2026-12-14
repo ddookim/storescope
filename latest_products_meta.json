@@ -1,75 +1,82 @@
 {
-  "generated_at": "2026-12-07T04:13:39.777728+00:00",
-  "week": "2026-W50",
+  "generated_at": "2026-12-14T11:00:00.169105+00:00",
+  "week": "2026-W51",
   "total_products_before_dedupe": null,
-  "total_after_dedupe": 811,
+  "total_after_dedupe": 4918,
   "top_products_returned": 20,
   "categories": [
     {
-      "product_type": "Tea & Coffee",
-      "product_count": 59,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Maxwell & Williams"
-      ]
-    },
-    {
-      "product_type": "Servingware",
-      "product_count": 39,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Maxwell & Williams"
-      ]
-    },
-    {
-      "product_type": "Dinnerware",
-      "product_count": 38,
-      "vendor_count": 1,
-      "top_vendors": [
-        "Maxwell & Williams"
-      ]
-    },
-    {
-      "product_type": "Fragrance",
-      "product_count": 27,
+      "product_type": "Knit Tops",
+      "product_count": 343,
       "vendor_count": 2,
       "top_vendors": [
-        "Love Anna x",
-        "Maxwell & Williams"
+        "Everlane",
+        "Fashion Nova"
       ]
     },
     {
-      "product_type": "Wide Leg",
-      "product_count": 26,
+      "product_type": "Semi Permanent Tattoo",
+      "product_count": 325,
+      "vendor_count": 36,
+      "top_vendors": [
+        "Alexandra Newbould",
+        "Ben Gr.j Tattoo",
+        "Brandon Giambattista"
+      ]
+    },
+    {
+      "product_type": "Dresses",
+      "product_count": 319,
+      "vendor_count": 5,
+      "top_vendors": [
+        "Everlane",
+        "Fashion Nova",
+        "Lunya"
+      ]
+    },
+    {
+      "product_type": "Sweaters",
+      "product_count": 313,
+      "vendor_count": 6,
+      "top_vendors": [
+        "Everlane",
+        "Fashion Nova",
+        "Lunya"
+      ]
+    },
+    {
+      "product_type": "Matching Sets",
+      "product_count": 268,
       "vendor_count": 1,
       "top_vendors": [
-        "Gymshark"
+        "Fashion Nova"
       ]
     },
     {
-      "product_type": "Full Length",
-      "product_count": 23,
+      "product_type": "Woven Tops",
+      "product_count": 159,
+      "vendor_count": 2,
+      "top_vendors": [
+        "Everlane",
+        "Fashion Nova"
+      ]
+    },
+    {
+      "product_type": "Jewelry",
+      "product_count": 140,
       "vendor_count": 1,
       "top_vendors": [
-        "Gymshark"
+        "Fashion Nova"
       ]
     },
     {
-      "product_type": "Napery",
-      "product_count": 22,
-      "vendor_count": 1,
+      "product_type": "Outerwear",
+      "product_count": 117,
+      "vendor_count": 11,
       "top_vendors": [
-        "Maxwell & Williams"
-      ]
-    },
-    {
-      "product_type": "Woven Shirts",
-      "product_count": 21,
-      "vendor_count": 4,
-      "top_vendors": [
-        "OK Mens",
-        "OK Womens",
-        "Ok Mens"
+        "Cotopaxi",
+        "Everlane",
+        "Fashion Nova"
       ]
     }
   ]
