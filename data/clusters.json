@@ -1,1 +1,62 @@
-{}
+{
+  "af94d06b2f943b41": [
+    {
+      "domain": "brooklinen.com",
+      "product_id": 7454330126426,
+      "title": "Handwoven Bath Rug",
+      "price": "65.00",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/7126/files/BK6CE2_1.jpg",
+      "image_hash": "af94d06b2f323b81",
+      "handle": "handwoven-rug"
+    },
+    {
+      "domain": "parachutehome.com",
+      "product_id": 6702642397445,
+      "title": "Organic Tassel Bath Rug (Onyx and Pewter)",
+      "price": "69.00",
+      "image_url": "https://cdn.shopify.com/s/files/1/0396/8269/files/organic-tassel-bath-rug_onyx-and-pewter_main_1564.jpg",
+      "image_hash": "af94d06b2f943b41",
+      "handle": "organic-tassel-bath-rug-onyx-and-pewter"
+    }
+  ],
+  "b4c766ce9c189a3c": [
+    {
+      "domain": "outdoorvoices.com",
+      "product_id": 7686317572174,
+      "title": "Desert Shirt",
+      "price": "57.99",
+      "image_url": "https://cdn.shopify.com/s/files/1/0190/1390/files/desert-shirt-outdoor-voices-light-blue-oversized-fit_4.jpg",
+      "image_hash": "a46766ce9c9a9a34",
+      "handle": "w-desert-shirt-salt"
+    },
+    {
+      "domain": "tentree.com",
+      "product_id": 8322416246970,
+      "title": "TreeBlend Brackley T-Shirt",
+      "price": "27.00",
+      "image_url": "https://cdn.shopify.com/s/files/1/2341/3995/files/Blue-TreeBlend-V-Neck-T-Shirt-TCW2456-6063_1_2.jpg",
+      "image_hash": "b4c766ce9c189a3c",
+      "handle": "treeblend-brackley-t-shirt-lakeside-blue-heather"
+    }
+  ],
+  "e5c696669a319999": [
+    {
+      "domain": "outdoorvoices.com",
+      "product_id": 6822414254158,
+      "title": "The Exercise Dress",
+      "price": "100.00",
+      "image_url": "https://cdn.shopify.com/s/files/1/0190/1390/files/W401433-WTS-BLK_TheExerciseDress_Black_000.jpg",
+      "image_hash": "e4c78e639a319999",
+      "handle": "w-the-exercise-dress-black"
+    },
+    {
+      "domain": "tentree.com",
+      "product_id": 8066837971130,
+      "title": "Ashby Dress",
+      "price": "39.20",
+      "image_url": "https://cdn.shopify.com/s/files/1/2341/3995/files/Black-Twist-Back-Tank-Dress-TCW6193-0164_1.jpg",
+      "image_hash": "e5c696669a319999",
+      "handle": "ashby-dress-meteorite-black"
+    }
+  ]
+}

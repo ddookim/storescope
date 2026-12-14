@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "cluster_id": "af94d06b2f943b41",
+    "store_count": 2,
+    "product_count": 2,
+    "domains": [
+      "parachutehome.com",
+      "brooklinen.com"
+    ],
+    "representative_title": "Handwoven Bath Rug",
+    "representative_price": "65.00",
+    "representative_image": "https://cdn.shopify.com/s/files/1/0951/7126/files/BK6CE2_1.jpg",
+    "price_range": {
+      "min": 65.0,
+      "max": 69.0
+    }
+  },
+  {
+    "cluster_id": "b4c766ce9c189a3c",
+    "store_count": 2,
+    "product_count": 2,
+    "domains": [
+      "outdoorvoices.com",
+      "tentree.com"
+    ],
+    "representative_title": "TreeBlend Brackley T-Shirt",
+    "representative_price": "27.00",
+    "representative_image": "https://cdn.shopify.com/s/files/1/2341/3995/files/Blue-TreeBlend-V-Neck-T-Shirt-TCW2456-6063_1_2.jpg",
+    "price_range": {
+      "min": 27.0,
+      "max": 57.99
+    }
+  },
+  {
+    "cluster_id": "e5c696669a319999",
+    "store_count": 2,
+    "product_count": 2,
+    "domains": [
+      "outdoorvoices.com",
+      "tentree.com"
+    ],
+    "representative_title": "Ashby Dress",
+    "representative_price": "39.20",
+    "representative_image": "https://cdn.shopify.com/s/files/1/2341/3995/files/Black-Twist-Back-Tank-Dress-TCW6193-0164_1.jpg",
+    "price_range": {
+      "min": 39.2,
+      "max": 100.0
+    }
+  }
+]
