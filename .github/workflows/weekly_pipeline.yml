@@ -12,8 +12,9 @@ name: Weekly Pipeline (Crawl + Cluster + Trend)
 #   3. 첫 실행: Actions 탭 → "Weekly Pipeline" → Run workflow (수동 트리거 가능)
 
 on:
-  schedule:
-    - cron: "0 23 * * 0"  # 일요일 23:00 UTC
+  # 2026-12-21: schedule off - sales paused, digests stopped. Run manually via workflow_dispatch if needed.
+  # schedule:
+  #   - cron: "0 23 * * 0"  # 일요일 23:00 UTC
   workflow_dispatch:       # 수동 트리거 허용 (디버깅 + 첫 실행용)
 
 # SEC: DB-less 모드 (NEON_DB_URL 미설정) 에서만 data/*.json 커밋 back 필요.
