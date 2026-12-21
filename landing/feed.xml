@@ -1,174 +1,174 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>StoreScope Weekly · 2026-W51</title>
+    <title>StoreScope Weekly · 2026-W52</title>
     <link>https://ddookim.github.io/storescope/digest-sample.html</link>
     <atom:link href="https://ddookim.github.io/storescope/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Newest DTC brand product launches from 50+ curated Shopify brands. Updated every Monday. Hot: Knit Tops (343), Semi Permanent Tattoo (325), Dresses (319), Sweaters (313), Matching Sets (268).</description>
+    <description>Newest DTC brand product launches from 50+ curated Shopify brands. Updated every Monday. Hot: Knit Tops (67), Sweaters (60), Apparel (55), Dresses (53), Uncategorized (49).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:00:00 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:59:41 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:59:41 +0000</pubDate>
     <ttl>10080</ttl>
     <generator>StoreScope pipeline/latest_products.py</generator>
     <item>
-      <title>Body Crème Santorini</title>
+      <title>The Jack in Smoke Oxford</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p1</link>
-      <guid isPermaLink="false">theouai.com#body-creme-santorini</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:05 -0500</pubDate>
-      <description>OUAI · Body · $40.00 · 0.2d old</description>
-      <category>Body</category>
+      <guid isPermaLink="false">taylorstitch.com#jack-in-smoke-oxford-2601</guid>
+      <pubDate>Sun, 20 Dec 2026 13:28:57 -0800</pubDate>
+      <description>Taylor Stitch · Wovens · $128.00 · 0.2d old</description>
+      <category>Wovens</category>
     </item>
     <item>
-      <title>Jolly Folk Gin Martini Fragrance Candle 50g Set of 3 Assorted Gift Boxed</title>
+      <title>The Box-Cut Tee in Essential Cotton | Sagebrush | No Pocket</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p2</link>
-      <guid isPermaLink="false">maxwellandwilliams.com#jg0257</guid>
-      <pubDate>Mon, 14 Dec 2026 12:01:32 +1100</pubDate>
-      <description>Love Anna x · Christmas · $19.95 · 0.4d old</description>
-      <category>Christmas</category>
+      <guid isPermaLink="false">everlane.com#womens-organic-cotton-box-cut-tee-sagebrush</guid>
+      <pubDate>Sun, 20 Dec 2026 03:10:01 -0800</pubDate>
+      <description>Everlane · Knit Tops · $14.00 · 0.6d old</description>
+      <category>Knit Tops</category>
     </item>
     <item>
-      <title>The Grade-A Cashmere Crew | Canvas</title>
+      <title>Its Always Casual Pant Set - Navy</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p3</link>
-      <guid isPermaLink="false">everlane.com#mens-cashmere-crew-canvas</guid>
-      <pubDate>Sun, 13 Dec 2026 16:10:01 -0800</pubDate>
-      <description>Everlane · Sweaters · $104.00 · 0.5d old</description>
-      <category>Sweaters</category>
+      <guid isPermaLink="false">fashionnova.com#its-always-casual-pant-set-fncolorname-navy</guid>
+      <pubDate>Sat, 19 Dec 2026 16:33:13 -0800</pubDate>
+      <description>Fashion Nova · Matching Sets · $54.99 · 1.1d old</description>
+      <category>Matching Sets</category>
     </item>
     <item>
-      <title>Gymshark Storm Seamless T-Shirt - Dark Grey/Zesty Red</title>
+      <title>Women&#x27;s Featherbed Insole - Dasher NZ - Medium Grey</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p4</link>
-      <guid isPermaLink="false">gymshark.com#gymshark-storm-seamless-t-shirt-ss-tops-2</guid>
-      <pubDate>Sun, 13 Dec 2026 11:00:49 -0800</pubDate>
-      <description>Gymshark · T Shirt · $38.00 · 0.7d old</description>
-      <category>T Shirt</category>
-    </item>
-    <item>
-      <title>Washable Silk Oversized Sleep Tee</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p5</link>
-      <guid isPermaLink="false">lunya.co#womens-washable-silk-oversized-sleep-tee-deep-blue</guid>
-      <pubDate>Sun, 13 Dec 2026 11:33:26 -0500</pubDate>
-      <description>Lunya · Tops · $168.00 · 0.8d old</description>
-      <category>Tops</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Atlas Short Sleeve Shirt - Black</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p6</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-labs-3d-print-knit-short-sleeve-shirt-black</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:13 -0500</pubDate>
-      <description>Men&#x27;s Atlas Short Sleeve Shirt · Men&#x27;s Shirts · $152.00 · 1.4d old</description>
-      <category>Men&#x27;s Shirts</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Atlas Air Tee - Black</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p7</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-3d-print-knit-air-tee-black</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:11 -0500</pubDate>
-      <description>Men&#x27;s Atlas Air Tee · Men&#x27;s Tees · $125.00 · 1.4d old</description>
-      <category>Men&#x27;s Tees</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Velocity Suit Jacket - Oatmeal (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p8</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-velocity-suit-jacket-oatmeal-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:09 -0500</pubDate>
-      <description>Men&#x27;s Velocity Blazer (MPS) · Men&#x27;s Blazers · $478.00 · 1.4d old</description>
-      <category>Men&#x27;s Blazers</category>
-    </item>
-    <item>
-      <title>Women&#x27;s Velocity Straight Leg Pant - Oatmeal (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p9</link>
-      <guid isPermaLink="false">ministryofsupply.com#womens-velocity-straight-leg-pant-oatmeal-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:07 -0500</pubDate>
-      <description>Women&#x27;s Velocity Pant (MPS) · Women&#x27;s Bottoms · $228.00 · 1.4d old</description>
-      <category>Women&#x27;s Bottoms</category>
-    </item>
-    <item>
-      <title>Women&#x27;s Velocity Tailored Blazer - Oatmeal (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p10</link>
-      <guid isPermaLink="false">ministryofsupply.com#womens-velocity-tailored-blazer-oatmeal-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:05 -0500</pubDate>
-      <description>Women&#x27;s Velocity Tailored Blazer (MPS) · Women&#x27;s Blazers · $448.00 · 1.4d old</description>
-      <category>Women&#x27;s Blazers</category>
-    </item>
-    <item>
-      <title>Flightweight Packing Cube Set</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p11</link>
-      <guid isPermaLink="false">ministryofsupply.com#flightweight-packing-cube-set</guid>
-      <pubDate>Sat, 12 Dec 2026 21:35:03 -0500</pubDate>
-      <description>Flightweight Packing Cube Set · Bags · $49.00 · 1.4d old</description>
-      <category>Bags</category>
-    </item>
-    <item>
-      <title>Men&#x27;s AeroKnit Sport Shirt - Chambray Wide Stripe (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p12</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-aeroknit-sport-shirt-chambray-wide-stripe-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:47 -0500</pubDate>
-      <description>Men&#x27;s AeroKnit Shirt · Men&#x27;s Shirts · $128.00 · 1.4d old</description>
-      <category>Men&#x27;s Shirts</category>
-    </item>
-    <item>
-      <title>Men&#x27;s AeroPoplin Short-Sleeve Shirt - Jet Black (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p13</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-aeropoplin-short-sleeve-shirt-jet-black-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:45 -0500</pubDate>
-      <description>Men&#x27;s AeroPoplin Short-Sleeve Shirt (MPS · Men&#x27;s Shirts · $135.00 · 1.4d old</description>
-      <category>Men&#x27;s Shirts</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Atlas Air Polo - Ivory</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p14</link>
-      <guid isPermaLink="false">ministryofsupply.com#men-s-labs-3d-print-knit-air-polo-ivory</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:42 -0500</pubDate>
-      <description>Men&#x27;s Atlas Air Polo · Men&#x27;s Polos · $178.00 · 1.4d old</description>
-      <category>Men&#x27;s Polos</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Apollo Polo - Navy (MPS)</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p15</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-apollo-polo-navy-mps</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:38 -0500</pubDate>
-      <description>Men&#x27;s Apollo Polo · Men&#x27;s Polos · $118.00 · 1.4d old</description>
-      <category>Men&#x27;s Polos</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Travel Merino Boxer Brief - Slate</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p16</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-travel-merino-boxer-brief-slate</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:33 -0500</pubDate>
-      <description>Men&#x27;s Travel Merino Boxer Brief · Men&#x27;s Underwear · $29.00 · 1.4d old</description>
-      <category>Men&#x27;s Underwear</category>
-    </item>
-    <item>
-      <title>Men&#x27;s Travel Merino Tee - Black</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p17</link>
-      <guid isPermaLink="false">ministryofsupply.com#mens-travel-merino-tee-black</guid>
-      <pubDate>Sat, 12 Dec 2026 21:22:31 -0500</pubDate>
-      <description>Men&#x27;s Travel Merino Tee · Men&#x27;s Tees · $69.00 · 1.4d old</description>
-      <category>Men&#x27;s Tees</category>
-    </item>
-    <item>
-      <title>NFL 49ers Legacy Top - Black/combo</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p18</link>
-      <guid isPermaLink="false">fashionnova.com#nfl-49ers-legacy-top-fncolorname-black-combo</guid>
-      <pubDate>Fri, 11 Dec 2026 17:14:30 -0800</pubDate>
-      <description>Fashion Nova · Graphic Tees · $27.99 · 2.4d old</description>
-      <category>Graphic Tees</category>
-    </item>
-    <item>
-      <title>Deck the Decals Sticker Pack</title>
-      <link>https://ddookim.github.io/storescope/digest-sample.html#p19</link>
-      <guid isPermaLink="false">deathwishcoffee.com#deck-the-decals-sticker-pack</guid>
-      <pubDate>Fri, 11 Dec 2026 17:33:21 -0500</pubDate>
-      <description>Sticker App · Accessories · $5.00 · 2.5d old</description>
+      <guid isPermaLink="false">allbirds.com#womens-featherbed-insole-dasher-nz</guid>
+      <pubDate>Fri, 18 Dec 2026 12:47:46 -0800</pubDate>
+      <description>Allbirds · Accessories · $20.00 · 2.2d old</description>
       <category>Accessories</category>
     </item>
     <item>
-      <title>Teas &amp; C&#x27;s Dahlia Daze Ceramic Teaspoon Set of 4</title>
+      <title>Batac 16L Daypack - Del Día</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p5</link>
+      <guid isPermaLink="false">cotopaxi.com#batac-16l-pack-del-dia</guid>
+      <pubDate>Fri, 18 Dec 2026 11:33:21 -0700</pubDate>
+      <description>Cotopaxi · Del Dia · $70.00 · 2.3d old</description>
+      <category>Del Dia</category>
+    </item>
+    <item>
+      <title>Pride Stripe Beach Towel - Last Call</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p6</link>
+      <guid isPermaLink="false">brooklinen.com#pride-stripe-beach-towel-last-call</guid>
+      <pubDate>Fri, 18 Dec 2026 06:05:15 -0500</pubDate>
+      <description>Brooklinen · Towels · $41.40 · 2.6d old</description>
+      <category>Towels</category>
+    </item>
+    <item>
+      <title>Tropical Twilight Insulated Wine Cooler Bag</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p7</link>
+      <guid isPermaLink="false">maxwellandwilliams.com#li0084</guid>
+      <pubDate>Fri, 18 Dec 2026 12:40:15 +1100</pubDate>
+      <description>Maxwell &amp; Williams · Outdoor Leisure · $29.95 · 3.0d old</description>
+      <category>Outdoor Leisure</category>
+    </item>
+    <item>
+      <title>Sojourn Polo  - Outerworn</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p8</link>
+      <guid isPermaLink="false">outerknown.com#sojourn-polo-ftvaasydnt-resale</guid>
+      <pubDate>Thu, 17 Dec 2026 17:08:13 -0800</pubDate>
+      <description>Trove · Knit Shirts · $50.00 · 3.0d old</description>
+      <category>Knit Shirts</category>
+    </item>
+    <item>
+      <title>Chroma Blanket Shirt - SALE</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p9</link>
+      <guid isPermaLink="false">outerknown.com#chroma-blanket-shirt-clay</guid>
+      <pubDate>Thu, 17 Dec 2026 16:21:41 -0800</pubDate>
+      <description>OK Mens · Woven Shirts · $118.00 · 3.1d old</description>
+      <category>Woven Shirts</category>
+    </item>
+    <item>
+      <title>Super Dry Shampoo Cape Town Set</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p10</link>
+      <guid isPermaLink="false">theouai.com#super-dry-shampoo-cape-town-kit</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:53 -0500</pubDate>
+      <description>OUAI · Bundle · $39.00 · 3.2d old</description>
+      <category>Bundle</category>
+    </item>
+    <item>
+      <title>Italian Striped Linen Sutton Suit</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p11</link>
+      <guid isPermaLink="false">toddsnyder.com#italian-striped-linen-sutton-suit</guid>
+      <pubDate>Thu, 17 Dec 2026 17:15:35 -0500</pubDate>
+      <description>Todd Snyder · Suit Outfit · $538.00 · 3.2d old</description>
+      <category>Suit Outfit</category>
+    </item>
+    <item>
+      <title>Caramel Apple</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p12</link>
+      <guid isPermaLink="false">drinkolipop.com#caramel-apple</guid>
+      <pubDate>Thu, 17 Dec 2026 09:42:08 -0800</pubDate>
+      <description>OLIPOP · 9g Fiber · $35.99 · 3.3d old</description>
+      <category>9g Fiber</category>
+    </item>
+    <item>
+      <title>The Big Softie</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p13</link>
+      <guid isPermaLink="false">outerknown.com#the-big-softie-oatmeal</guid>
+      <pubDate>Thu, 17 Dec 2026 11:36:37 -0800</pubDate>
+      <description>OK Womens · Sweaters · $298.00 · 3.3d old</description>
+      <category>Sweaters</category>
+    </item>
+    <item>
+      <title>Morrell Fleck Sweater</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p14</link>
+      <guid isPermaLink="false">tentree.com#morrell-fleck-sweater-dark-forest-green-fleck</guid>
+      <pubDate>Thu, 17 Dec 2026 09:25:18 -0700</pubDate>
+      <description>tentree · Womens · $98.00 · 3.4d old</description>
+      <category>Womens</category>
+    </item>
+    <item>
+      <title>Eau de Parfum - No.14 Icila</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p15</link>
+      <guid isPermaLink="false">maisonlouismarie.com#no-14-icila-eau-de-parfum</guid>
+      <pubDate>Thu, 17 Dec 2026 07:03:08 -0800</pubDate>
+      <description>Maison Louis Marie · Personal fragrance · $100.00 · 3.5d old</description>
+      <category>Personal fragrance</category>
+    </item>
+    <item>
+      <title>Field Bracket</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p16</link>
+      <guid isPermaLink="false">peakdesign.com#field-bracket</guid>
+      <pubDate>Wed, 16 Dec 2026 14:58:27 -0800</pubDate>
+      <description>Peak Design · Camera Accessories · $149.95 · 4.1d old</description>
+      <category>Camera Accessories</category>
+    </item>
+    <item>
+      <title>2025 Tenuta Gracciano della Seta Rosso di Montepulciano</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p17</link>
+      <guid isPermaLink="false">dryfarmwines.com#2025-tenuta-gracciano-della-seta-rosso-di-montepulciano</guid>
+      <pubDate>Wed, 16 Dec 2026 00:33:09 -0800</pubDate>
+      <description>Dry Farm Wines · Wine · $141.00 · 4.7d old</description>
+      <category>Wine</category>
+    </item>
+    <item>
+      <title>VAER x Outerknown D4 USA Solar Diver</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p18</link>
+      <guid isPermaLink="false">outerknown.com#vaer-x-outerknown-d4-usa-solar-diver</guid>
+      <pubDate>Mon, 14 Dec 2026 16:49:28 -0800</pubDate>
+      <description>Vaer · Watch + Jewelry Accessories · $549.00 · 6.0d old</description>
+      <category>Watch + Jewelry Accessories</category>
+    </item>
+    <item>
+      <title>Ridge Wallet - Fantasy Football Loser</title>
+      <link>https://ddookim.github.io/storescope/digest-sample.html#p19</link>
+      <guid isPermaLink="false">ridgewallet.com#fantasy-football-loser</guid>
+      <pubDate>Mon, 14 Dec 2026 18:34:42 -0800</pubDate>
+      <description>Ridge · EDC · $95.00 · 6.0d old</description>
+      <category>EDC</category>
+    </item>
+    <item>
+      <title>Perfume Oil - No.12 Bousval, Mini</title>
       <link>https://ddookim.github.io/storescope/digest-sample.html#p20</link>
-      <guid isPermaLink="false">maxwellandwilliams.com#hv0350</guid>
-      <pubDate>Sat, 12 Dec 2026 09:10:44 +1100</pubDate>
-      <description>Maxwell &amp; Williams · Cutlery · $14.95 · 2.5d old</description>
-      <category>Cutlery</category>
+      <guid isPermaLink="false">maisonlouismarie.com#sample-perfume-oil-3ml-roller-bottle-no-12-bousval</guid>
+      <pubDate>Mon, 14 Dec 2026 10:10:29 -0800</pubDate>
+      <description>Maison Louis Marie® Official Site · Uncategorized · $17.00 · 6.3d old</description>
+      <category>Uncategorized</category>
     </item>
   </channel>
 </rss>
